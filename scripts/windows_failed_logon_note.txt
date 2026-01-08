@@ -1,0 +1,10 @@
+Scénario : Échecs de login RDP (Event ID 4625)
+
+1. Ouvrir le client RDP depuis ta machine.
+2. Cibler l'instance Windows-Client (IP ou DNS).
+3. Essayer de se connecter plusieurs fois (4-5 fois) avec un mauvais mot de passe.
+4. Attendre quelques secondes.
+5. Dans Wazuh :
+   - Aller dans Security Events
+   - Filtrer sur l'agent Windows-Client
+   - Chercher les events 4625 et la règle 60137 (Windows User Logoff).
